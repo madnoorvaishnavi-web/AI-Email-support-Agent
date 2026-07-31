@@ -1,0 +1,16 @@
+# Sensitive configuration files
+.env
+
+# Google API Credentials & Tokens
+credentials/
+token.json
+
+# Python caches and compilations
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Editor-specific directories
+.vscode/
+.idea/
